@@ -22,8 +22,10 @@ of BMW AG.
 ## Start
 
 This repository is a template: the least an application needs, ready to
-build. `src/main.cpp` opens the window, shows a name, keeps NBT Manager's
-heartbeat and stops on a long BACK hold.
+build. `src/main.cpp` opens the window, shows a page in NBT Manager's look
+(the SDK's [UI kit](https://github.com/NBTFoundry/sdk/blob/main/docs/ui.md):
+the manager's theme, language and controls), keeps its heartbeat and stops
+on a long BACK hold.
 
 1. **Make your repository** from it, next to `sdk` and `manager`:
    ```sh
@@ -37,8 +39,9 @@ heartbeat and stops on a long BACK hold.
 4. **Choose the form** it takes on the head unit: [The form](#the-form).
 5. **Write the application** in `src/main.cpp`, where its comments say.
    The [examples](https://github.com/NBTFoundry/examples) show controls for
-   the iDrive controller and gamepads, settings and a status line, and a
-   screen made of LVGL widgets; the SDK's
+   the iDrive controller and gamepads, settings and a status line, and
+   screens in NBT Manager's look in seven languages (menus, waits,
+   questions, the phone page); the SDK's
    [API](https://github.com/NBTFoundry/sdk/blob/main/docs/api.md) has the rest.
 
 To port an existing program (a game, an emulator, a tool) rather than write
@@ -135,7 +138,9 @@ documentation are licensed under **MPL-2.0**; see [LICENSE](LICENSE).
 Original NBTFoundry logos and artwork are MPL-2.0; copyright permission for
 artwork does not grant trademark rights or imply endorsement by BMW AG.
 
-See [legal/README.md](legal/README.md) for third-party license notices.
+Builds link the SDK, whose UI kit brings LVGL (MIT) and its fonts (SIL Open
+Font License 1.1); `legal/NOTICE.txt` carries their notices. See
+[legal/README.md](legal/README.md) for third-party license notices.
 
 ### Application artwork
 

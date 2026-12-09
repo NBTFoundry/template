@@ -5,15 +5,16 @@ An application for NBT Manager on the NBT App SDK. Check out, next to this
 repository:
 
 - [NBTFoundry/sdk](https://github.com/NBTFoundry/sdk) as `../sdk`, at the
-  commit in `release/sdk.ref`; `make -C ../sdk toolchain` once for the head
-  unit's builds.
+  commit in `release/sdk.ref`, with its submodules (LVGL among them);
+  `make -C ../sdk toolchain` once for the head unit's builds.
 - [NBTFoundry/manager](https://github.com/NBTFoundry/manager) as
   `../manager`, for packaging and its documentation.
 
 ## Where to look
 
-- The SDK's API: `../sdk/docs/api.md`; the three forms (module, guest,
-  native) and the toolchain: `../sdk/docs/native-apps.md`.
+- The SDK's API: `../sdk/docs/api.md`; screens in NBT Manager's look (the
+  UI kit): `../sdk/docs/ui.md`; the three forms (module, guest, native) and
+  the toolchain: `../sdk/docs/native-apps.md`.
 - What NBT Manager gives an application (capabilities, limits, permissions):
   `../manager/docs/app-bridge.md`.
 - The SDK's skills, `../sdk/.claude/skills/<name>/SKILL.md`. Written for ports,
@@ -23,6 +24,7 @@ repository:
 | --- | --- |
 | The Makefile and builds | `port-build` |
 | The form on the head unit | `port-module` |
+| Screens: menus, waits, questions, texts, the phone page | `port-ui` |
 | Controls: iDrive controller, gamepads, keyboard | `port-controls` |
 | Tests without a car | `port-tests` |
 | The package (`release/package.args`) | `port-package` |

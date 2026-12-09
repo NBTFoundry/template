@@ -155,7 +155,7 @@ class UserLaunchTest(unittest.TestCase):
 class PackageTest(unittest.TestCase):
     def test_the_package_declares_its_bridge_and_settings(self):
         """The Makefile's FORM, signed with a throw-away key: with the runner
-        (module, guest) bridge 1.7 and `runner`; native, neither."""
+        (module, guest) `runner`; native, without."""
         verify = MGR_DIR / "build" / "nbt-verify"
         if not (MGR_DIR / "tools/package.py").exists() or not verify.exists():
             self.skipTest("the manager's tools/package.py or build/nbt-verify is missing")
@@ -189,13 +189,12 @@ class PackageTest(unittest.TestCase):
             out = subprocess.run([str(verify), str(tmp / "myapp-0.1.0.nbt"), str(public), "myapp",
                                   "nbt_6.5_armv7"], check=True, capture_output=True, text=True).stdout
             self.assertIn("app=myapp\n", out)
+            self.assertIn("bridge=1.10\n", out)
             if FORM == "native":
-                self.assertIn("bridge=1.5\n", out)
                 self.assertIn("bridge-uses=show,controller\n", out)
             else:
-                self.assertIn("bridge=1.7\n", out)
                 self.assertIn("bridge-uses=show,controller,runner\n", out)
-            self.assertIn("bridge-optional=status,live-settings\n", out)
+            self.assertIn("bridge-optional=status,live-settings,gamepad,touch\n", out)
 
 
 class NoticeTest(unittest.TestCase):
