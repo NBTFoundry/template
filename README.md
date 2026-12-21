@@ -13,7 +13,7 @@
 An application for the iDrive screen on the [NBT App SDK](https://github.com/NBTFoundry/sdk),
 installed and launched through [NBT Manager](https://github.com/NBTFoundry/manager).
 
-**Supported head units:** BMW NBT Evo (iDrive 6).
+**Supported head units:** BMW NBT EVO (iDrive 6).
 
 Not affiliated with or endorsed by BMW AG. BMW, iDrive and NBT are trademarks
 of BMW AG.
