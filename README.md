@@ -40,7 +40,7 @@ on a long BACK hold.
 5. **Write the application** in `src/main.cpp`, where its comments say.
    The [examples](https://github.com/NBTFoundry/examples) show controls for
    the iDrive controller and gamepads, settings and a status line, and
-   screens in NBT Manager's look in seven languages (menus, waits,
+   screens in NBT Manager's look in thirteen languages (menus, waits,
    questions, the phone page); the SDK's
    [API](https://github.com/NBTFoundry/sdk/blob/main/docs/api.md) has the rest.
 
